@@ -1,10 +1,9 @@
 package com.cras.entity;
-
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
-
+// importing required files
 @Getter
 @Setter
 @ToString
